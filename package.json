@@ -1,0 +1,11 @@
+﻿{
+  "name": "kaoyan-quiz-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "考研大纲答题系统 安卓套壳",
+  "dependencies": {
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/cli": "^6.2.0"
+  }
+}

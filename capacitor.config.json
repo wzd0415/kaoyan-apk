@@ -1,0 +1,13 @@
+﻿{
+  "appId": "cn.kaoyan.quiz",
+  "appName": "考研答题",
+  "webDir": "www",
+  "server": {
+    "url": "https://wzd0415.github.io/kaoyantiku/",
+    "androidScheme": "https",
+    "allowNavigation": ["wzd0415.github.io", "hf-mirror.com", "cdn.jsdelivr.net"]
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
